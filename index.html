@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>أم محمد للدواجن والمجمدات</title>
+
+<meta name="description" content="أفضل الدواجن واللحوم المجمدة والطازجة في برج العرب">
+
+<link rel="icon" href="images/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- شاشة البداية -->
+
+<div id="loader">
+
+<img src="images/logo.png" alt="أم محمد">
+
+</div>
+
+<!-- بداية الموقع -->
+
+<div id="website">
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="أم محمد">
+        </div>
+    
+        <ul class="nav-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#products">المنتجات</a></li>
+            <li><a href="#offers">العروض</a></li>
+            <li><a href="#about">من نحن</a></li>
+            <li><a href="#contact">اتصل بنا</a></li>
+        </ul>
+    
+        <a href="https://wa.me/201000000000" class="whatsapp-btn">
+            اطلب الآن
+        </a>
+    
+    </nav>
+</header>
+
+<section class="hero">
+
+<video autoplay muted loop playsinline>
+
+<source src="videos/hero.mp4" type="video/mp4">
+
+</video>
+
+<div class="hero-content">      
+
+    <span class="welcome">
+    أهلاً بكم في
+    </span>
+    
+    <h1>
+    أم محمد للدواجن والمجمدات
+    </h1>
+    
+    <p>
+    
+    نوفر أفضل أنواع الدواجن واللحوم المجمدة والطازجة بأعلى جودة، وأسعار منافسة، مع خدمة توصيل سريعة تلبي احتياجاتكم اليومية.
+    
+    </p>
+    
+    <div class="hero-buttons">
+    
+        <a href="#products" class="hero-btn">
+            تصفح المنتجات
+        </a>
+    
+    <a href="#" class="hero-btn2">
+    
+    اطلب الآن
+    
+    </a>
+    
+    </div>
+    
+    </div>
+
+</section>
+
+</div>
+<section id="products" class="products">
+
+    <h2>منتجاتنا</h2>
+
+    <div class="slider">
+
+        <button class="prev">&#10094;</button>
+
+        <div class="slides">
+
+            <div class="slide">
+                <img src="images/whole-chicken.jpg" alt="دجاج كامل">
+                <h3>دجاج كامل</h3>
+                <p>دواجن طازجة بأعلى جودة</p>
+                <a href="https://wa.me/201000000000">
+                    اطلب الآن
+                </a>
+            </div>
+
+
+            <div class="slide">
+                <img src="images/breast.jpg" alt="صدور دجاج">
+                <h3>صدور دجاج</h3>
+                <p>قطع مختارة بعناية</p>
+                <a href="https://wa.me/201000000000">
+                    اطلب الآن
+                </a>
+            </div>
+
+
+            <div class="slide">
+                <img src="images/drumsticks.jpg" alt="دبابيس">
+                <h3>دبابيس دجاج</h3>
+                <p>طعم مميز وجودة عالية</p>
+                <a href="https://wa.me/201000000000">
+                    اطلب الآن
+                </a>
+            </div>
+
+
+        </div>
+
+        <button class="next">&#10095;</button>
+
+    </div>
+
+</section>
+<script src="js/main.js"></script>
+<script>
+
+    let index = 0;
+    
+    const slides = document.querySelector(".slides");
+    const total = document.querySelectorAll(".slide").length;
+    
+    
+    document.querySelector(".next").onclick = function(){
+    
+        index++;
+    
+        if(index >= total){
+            index = 0;
+        }
+    
+        slides.style.transform = 
+        "translateX(-" + index * 100 + "%)";
+    
+    };
+    
+    
+    document.querySelector(".prev").onclick = function(){
+    
+        index--;
+    
+        if(index < 0){
+            index = total - 1;
+        }
+    
+        slides.style.transform =
+        "translateX(-" + index * 100 + "%)";
+    
+    };
+    
+    
+    </script>
+</body>
+
+</html>
